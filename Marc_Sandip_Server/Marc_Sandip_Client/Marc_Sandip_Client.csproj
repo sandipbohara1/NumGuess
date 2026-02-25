@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Server\Server.csproj" />
+    <ProjectReference Include="..\test\test.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="generic_connection_dialog">
+      <HintPath>..\..\generic_connection_dialog.dll</HintPath>
+    </Reference>
+    <Reference Include="MHannah_ConnectLib">
+      <HintPath>..\..\MHannah_ConnectLib.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
